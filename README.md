@@ -8,8 +8,10 @@ Open `index.html` in a current desktop or mobile browser. Use WASD or the arrow 
 
 ## Publish
 
-This is a static site. Upload the folder containing `index.html` to a static web host, or add it to a Git-based static hosting project. Check the host's current instructions for publishing a plain HTML site and connect a domain if desired.
+The game is hosted for free on GitHub Pages: https://sparshs47.github.io/mothlight/
 
-## Ads and revenue
+## Optional donations with no upfront hosting cost
 
-The sponsor-space panel is only a placeholder; it does not serve ads or earn revenue. Before adding an ad network, apply to its program, add its approved publisher code and consent/privacy disclosures as required for your audience and regions, and follow its placement policies. Ad approval and earnings are not guaranteed. Keep ads separate from gameplay controls and never encourage accidental clicks.
+The `mothlight-itch.zip` archive is ready to upload to an itch.io project as an HTML game. itch.io supports optional donations for HTML games; it does not support selling access to an embedded HTML game. Create a creator account, upload the ZIP as an HTML game, and enable donations in the project settings. There is no upfront hosting subscription, but payment processors can deduct transaction fees and donations are not guaranteed.
+
+The sponsor-space panel on this page is only a placeholder. This site does not currently serve ads or earn revenue. Ad networks may require an eligible custom domain, approval, privacy disclosures, and consent setup.
